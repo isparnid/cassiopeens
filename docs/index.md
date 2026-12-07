@@ -11,12 +11,13 @@ La liste des derniers documents mis à jour (ci-dessous), inclut désormais les 
 ## Ressources
 
 * **[Site web des Cassiopéens](https://cassiopaea.org/)** - Œuvres de la mystique scientifique Laura Knight-Jadczyk, à l'origine de The Cassiopaean Experiment.
-
 * **[Forum des Cassiopéens](https://cassiopaea.org/forum/)**- Forum de discussion sur divers sujets liés à la Communauté de l'esprit cosmique (Fellowship of the Cosmic Mind, FOTCM).
 
 * **[CassWiki](https://casswiki-quartz.pages.dev/)** - Un projet de la Cassiopée.org communauté, visant à fournir un aperçu organisé des principaux sujets abordés sur le Forum de Cassiopée.
 
 * **[Cassiopaea Transcripts Search](https://cassiopaeatranscripts.org/)** - Site de recherche dans les transcriptions des séances Cassiopéennes.
+
+* **[Analyses orthographiques](./analyses-orthographe.md)** — Rapport d'analyse des fautes et incohérences d'orthographe pour tous les fichiers de 1994 à 2026 (33 rapports couvrant ~1,5 million mots analysés).
 
 * **[SOTT (Sign of the Times)](https://fr.sott.net/)** - Une source d'information indépendante, impartiale et alternative et des commentaires sur les événements mondiaux.
 
